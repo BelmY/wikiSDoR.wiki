@@ -7,7 +7,7 @@ _(C) By authors and editors, please, respect their rights_
 ***
 
 
-Some links and info to (free) SDR related books, courses and references:
+Some links and info to SDR related books, courses and references (most of them can be freely accessed, so, be ethic):
 
 ## Book 1. Software-Defined Radio for Engineers, 2018
 ***
