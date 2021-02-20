@@ -59,7 +59,8 @@ The following laboratory guides and source code were employed during the course,
 
 ## Book 3. Cognitive Radio Communications and Networks: Principles and Practice
 
-![](https://cpb-us-w2.wpmucdn.com/wp.wpi.edu/dist/9/312/files/2018/10/cog_radio_comms_net-wjmz6r.jpg)
+![](https://cpb-us-w2.wpmucdn.com/wp.wpi.edu/dist/9/312/files/2018/10/cog_radio_comms_net-wjmz6r.jpg?la=en&h=287&w=200)
+
 [TextBook link ](http://ecewp.ece.wpi.edu/wordpress/wireless/textbooks/cr-textbook/)
 
 [Wireles & SDR Publications at WPI](https://www.wireless.wpi.edu/publications/)
