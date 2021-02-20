@@ -364,10 +364,9 @@ You may download the book in its entirety here in zip format, The Scientist & En
       Glossary
       Index
 
-## Teaching & Courses. Digital Communication Systems Education via Software-Defined Radio Experimentation
+## Publications, Teaching & Courses. Wireless Innovation Laboratory at WPI
 ***
-Alexander M. Wyglinski, Di Pu, Daniel J. Cullen. “Digital Communication Systems Education via Software-Defined Radio Experimentation.” Proceedings of the 118th ASEE Annual Conference and Exposition (Vancouver, BC, Canada), 26-29 June 2011.
-
+![](https://www.wireless.wpi.edu/wp-content/themes/wpi_labs/img/wpi-logo.png)
 [Excellent teaching resources by WPI WILab](https://www.wireless.wpi.edu/teaching/)
 
 ### Contents
@@ -456,9 +455,7 @@ Amit Sail. Hardware Implementation of Filtering Based Sidelobe Suppression for S
 
 Harika Velamala. Filter Bank Multicarrier Modulation for Spectrally Agile Waveform Design. May 2013.
 
-Travis Collins. Implementation and Analysis of Spectral Subtraction and Signal Separation in Deterministic Wide-Band Anti-Jamming Scenarios. May 2013. 
-
-### Sponsor: Office of Naval Research.
+Travis Collins. Implementation and Analysis of Spectral Subtraction and Signal Separation in Deterministic Wide-Band Anti-Jamming Scenarios. May 2013. Sponsor: Office of Naval Research.
 
 Nathan Olivarez. Mitigating the Effects of Ionospheric Scintillation on GPS Carrier Recovery. May 2013.
 
