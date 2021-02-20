@@ -1,14 +1,16 @@
-# Welcome to the wikiSDoR wiki!
+_Links and info compiled by @Belmy (2019, 2021)_
 
-Links and info compiled by Belmy (2019)
-Credits for abstracts, info and book contents by respective authors
-(C) By authors and editors, please, respect their rights 
-===============================================================================
+_Credits for abstracts, info and book contents by respective authors_
+
+_(C) By authors and editors, please, respect their rights_
+
+***
+
 
 Some links and info to (free) SDR related books, courses and references:
 
-# Book 1. Software-Defined Radio for Engineers, 2018
-*****************************************************************************************************
+## Book 1. Software-Defined Radio for Engineers, 2018
+***
 Software-Defined Radio for Engineers, by Travis F. Collins, Robin Getz, Di Pu, and Alexander M. Wyglinski, 2018, ISBN-13: 978-1-63081-457-1.
 (Analog Devices)
 https://www.analog.com/en/education/education-library/software-defined-radio-for-engineers.html
@@ -23,9 +25,8 @@ This book is written for both industry practitioners who are seeking to enhance 
 
 The web site sdrforengineers provides supplementary materials for the text, hands on content, labs, assignments, end of chapter questions, that anyone can use or contribute to.
 
-# Book 2. Digital Communication Systems Education via Software-Defined Radio Experimentation
-*****************************************************************************************************
-
+## Book 2. Digital Communication Systems Education via Software-Defined Radio Experimentation
+***
 Alexander M. Wyglinski, Di Pu, Daniel J. Cullen. “Digital Communication Systems Education via Software-Defined Radio Experimentation.” Proceedings of the 118th ASEE Annual Conference and Exposition (Vancouver, BC, Canada), 26-29 June 2011.
 
 http://ecewp.ece.wpi.edu/wordpress/wireless/textbooks/sdrlabs/
@@ -46,9 +47,7 @@ The following laboratory guides and source code were employed during the course,
     Additional Material “Quick Reference Sheet“
 
 
-# Book 3. Cognitive Radio Communications and Networks: Principles and Practice
-************************************************************************************
-
+## Book 3. Cognitive Radio Communications and Networks: Principles and Practice
 http://ecewp.ece.wpi.edu/wordpress/wireless/textbooks/cr-textbook/
 
 Cognitive Radio Communications and Networks: Principles and Practice (Academic Press) is an edited textbook and reference guide designed for introducing the telecommunications generalist to the rapidly emerging area of cognitive radio.
@@ -81,7 +80,8 @@ The chapter lecture slides listed below are available for immediate download:
     Chapter 17: Auction-based spectrum markets in cognitive radio networks
     Chapter 18: GNU radio for cognitive radio experimentation
 
-# Book 4. Transforming Wireless Design with MATLAB
+## Book 4. Transforming Wireless Design with MATLAB
+***
 https://es.mathworks.com/campaigns/offers/wireless-design-ebook.html
 https://es.mathworks.com/content/dam/mathworks/tag-team/Objects/t/90543_80839v00_Transforming_Wireless_Design_ebook_v01.pdf
 (please, register your email at Matlab)
@@ -94,8 +94,8 @@ This practical guide outlines workflows and capabilities that allow you to:
     Model and simulate advanced, digitally controlled RF transceivers
     Prototype and test algorithm designs on commercial SDR platforms
 
-***** Book (Course) 5. Introductory Communication Systems Course Using SDR
-************************************************************************************
+# Book (Course) 5. Introductory Communication Systems Course Using SDR
+***
 Cory Prust (2019). Introductory Communication Systems Course Using SDR (https://www.mathworks.com/matlabcentral/fileexchange/69417-introductory-communication-systems-course-using-sdr), MATLAB Central File Exchange. Retrieved August 12, 2019.
  
 https://es.mathworks.com/matlabcentral/fileexchange/69417-introductory-communication-systems-course-using-sdr
@@ -140,8 +140,8 @@ Topic 6: Orthogonal Frequency Division Multiplexing
 - FFT Processing for OFDM Modulation and Demodulation
 - IEEE 802.11a WiFi Waveforms
 
-***** Book 6. MATLAB for Digital Communication
-************************************************************************************
+## Book 6. MATLAB for Digital Communication
+***
 version 1.0.0.0 (147 KB) by Won Yang
 The MATLAB programs in "MATLAB/Simulink for Digital Communication" authored by Won Y. Yang et. al
 
@@ -271,9 +271,8 @@ CHAPTER 11: OFDM SYSTEM
 11.7 IEEE STANDARD 802.11A - 1999
 
 
-***** Book 7. Software-Defined Radio Using MATLAB, Simulink, and the RTL-SDR
-************************************************************************************
-
+## Book 7. Software-Defined Radio Using MATLAB, Simulink, and the RTL-SDR
+***
 https://es.mathworks.com/campaigns/offers/download-rtl-sdr-ebook.html
 
 (please, register with a valid email)
@@ -294,8 +293,8 @@ Key features of this free ebook include:
 You can either download the ebook and all of the supporting files (including Simulink models, MATLAB scripts, and data files), or you can simply explore the ebook itself without the supporting files.
 
 
-***** Book 8. The Scientist & Engineer's Guide to Digital Signal Processing, 1999
-************************************************************************************
+## Book 8. The Scientist & Engineer's Guide to Digital Signal Processing, 1999
+***
 The Scientist and Engineer’s Guide to Digital Signal Processing, Steven W. Smith, Second Edition, California Technical Publishing , 1999, ISBN 0-9660176-7-6, ISBN 0-9660176-4-1, ISBN 0-9660176-6-8.
 
 https://www.analog.com/en/education/education-library/scientist_engineers_guide.html
@@ -313,17 +312,13 @@ You may download the book in its entirety here in zip format, The Scientist & En
     Applications
     Complex Techniques
 
-Table of Contents (pdf)
-
+Table of Contents
 Foundations
-
     Chapter 1: The Breadth and the Depth of DSP (pdf)
     Chapter 2: Statistics, Probability and Noise (pdf)
     Chapter 3: ADC and DAC (pdf)
     Chapter 4: DSP Software (pdf)
-
 Fundamentals
-
     Chapter 5: Linear Systems (pdf)
     Chapter 6: Convolution (pdf)
     Chapter 7: Properties of Convolution (pdf)
@@ -333,9 +328,7 @@ Fundamentals
     Chapter 11: Fourier Transform Pairs (pdf)
     Chapter 12: The Fast Fourier Transform (pdf)
     Chapter 13: Continuous Signal Processing (pdf)
-
 Digital Filters
-
     Chapter 14: Introduction to Digital Filters (pdf)
     Chapter 15: Moving Average Filters (pdf)
     Chapter 16: Windowed-Sinc Filters (pdf)
@@ -344,9 +337,7 @@ Digital Filters
     Chapter 19: Recursive Filters (pdf)
     Chapter 20: Chebyshev Filters (pdf)
     Chapter 21: Filter Comparison (pdf)
-
 Applications
-
     Chapter 22: Audio Processing (pdf)
     Chapter 23: Image Formation and Display (pdf)
     Chapter 24: Linear Image Processing (pdf)
@@ -355,14 +346,10 @@ Applications
     Chapter 27: Data Compression (pdf)
     Chapter 28: Digital Signal Processors (pdf)
     Chapter 29: Getting Started with DSPs (pdf)
-
 Complex Techniques
-
-    Chapter 30: Complex Numbers (pdf)
-    Chapter 31: The Complex Fourier Transform (pdf)
-    Chapter 32: The Laplace Transform (pdf)
-    Chapter 33: The z-Transform (pdf)
-
-Glossary (pdf)
-
-Index (pdf)
+    Chapter 30: Complex Numbers
+    Chapter 31: The Complex Fourier Transform
+    Chapter 32: The Laplace Transform
+    Chapter 33: The z-Transform
+Glossary
+Index
