@@ -109,10 +109,10 @@ The chapter lecture slides listed below are available for immediate download:
 Did you know that wireless design engineers can save 30% in development time by using MATLAB® and Simulink® to simulate, prototype, and verify their designs?
 
 This practical guide outlines workflows and capabilities that allow you to:
-*     Develop 5G technologies, including massive MIMO antenna arrays and beamforming
-*     Generate and analyze standard-compliant LTE and WLAN waveforms
-*     Model and simulate advanced, digitally controlled RF transceivers
-*     Prototype and test algorithm designs on commercial SDR platforms
+* Develop 5G technologies, including massive MIMO antenna arrays and beamforming
+* Generate and analyze standard-compliant LTE and WLAN waveforms
+* Model and simulate advanced, digitally controlled RF transceivers
+* Prototype and test algorithm designs on commercial SDR platforms
 
 # Book (Course) 5. Introductory Communication Systems Course Using SDR
 ***
