@@ -6,7 +6,6 @@ _(C) By authors and editors, please, respect their rights_
 
 ***
 
-
 Some links and info to SDR related books, courses and references (most of them can be freely accessed, so, be ethic):
 
 ## Book 1. Software-Defined Radio for Engineers, 2018
@@ -110,10 +109,10 @@ The chapter lecture slides listed below are available for immediate download:
 Did you know that wireless design engineers can save 30% in development time by using MATLAB® and Simulink® to simulate, prototype, and verify their designs?
 
 This practical guide outlines workflows and capabilities that allow you to:
-    Develop 5G technologies, including massive MIMO antenna arrays and beamforming
-    Generate and analyze standard-compliant LTE and WLAN waveforms
-    Model and simulate advanced, digitally controlled RF transceivers
-    Prototype and test algorithm designs on commercial SDR platforms
+*     Develop 5G technologies, including massive MIMO antenna arrays and beamforming
+*     Generate and analyze standard-compliant LTE and WLAN waveforms
+*     Model and simulate advanced, digitally controlled RF transceivers
+*     Prototype and test algorithm designs on commercial SDR platforms
 
 # Book (Course) 5. Introductory Communication Systems Course Using SDR
 ***
@@ -374,68 +373,64 @@ You may download the book in its entirety here in zip format, The Scientist & En
 [Excellent teaching resources by WPI WILab](https://www.wireless.wpi.edu/teaching/)
 
 ### Contents
-
 The teaching philosophy at WILab focuses on the learning of fundamental concepts followed by the synthesis of those concepts via hands-on experimentation. Whether it is an undergraduate or graduate course course, a Ph.D. dissertation or a M.S. thesis, an international community summer school or conference workshop, or a summer research internship experience at WPI, all WILab teaching activities involve this very powerful integrated approach to learning that combines theory and practice. 
 
 ### WILab Courses
+   ECE 2305. Introduction to Communications and Networks [Online Lectures]. Cat. I This course provides an introduction to the broad area of communications and networking, providing the context and fundamental knowledge appropriate for all electrical and computer engineers, as well as for further study in this area. The course is organized as a systems approach to communications and networking. Topics include key concepts and terminology (delay, loss, throughput, bandwidth, etc.), types of transmission media, addressing, switching, routing, networking principles and architectures, networking protocols, regulatory and applications issues. Recommended background: ECE 2010.
 
-ECE 2305. Introduction to Communications and Networks [Online Lectures]. Cat. I This course provides an introduction to the broad area of communications and networking, providing the context and fundamental knowledge appropriate for all electrical and computer engineers, as well as for further study in this area. The course is organized as a systems approach to communications and networking. Topics include key concepts and terminology (delay, loss, throughput, bandwidth, etc.), types of transmission media, addressing, switching, routing, networking principles and architectures, networking protocols, regulatory and applications issues. Recommended background: ECE 2010.
+   ECE 2312. Discrete-Time Signal and System Analysis Cat. I This course provides an introduction to the time and frequency domain analysis of discrete-time signals and linear systems. Topics include sampling and quantization, characterization of discrete-time sequences, the discrete-time Fourier transform, the discrete Fourier transform and its applications, the Z transform and its applications, convolution, characterization of FIR and IIR discrete-time systems, and the analysis and design of discrete-time filters. The course will include a focus on applications such as sampling and quantization, audio processing, navigation systems, and communications. Extensive use will be made of simulation tools including Matlab. Recommended background: MA 2051, ECE 2311 and a prior course in computer programming such as CS 2301 or CS 1101/2/4.
 
-ECE 2312. Discrete-Time Signal and System Analysis Cat. I This course provides an introduction to the time and frequency domain analysis of discrete-time signals and linear systems. Topics include sampling and quantization, characterization of discrete-time sequences, the discrete-time Fourier transform, the discrete Fourier transform and its applications, the Z transform and its applications, convolution, characterization of FIR and IIR discrete-time systems, and the analysis and design of discrete-time filters. The course will include a focus on applications such as sampling and quantization, audio processing, navigation systems, and communications. Extensive use will be made of simulation tools including Matlab. Recommended background: MA 2051, ECE 2311 and a prior course in computer programming such as CS 2301 or CS 1101/2/4.
+   ECE 3311. Principles of Communication Systems Cat. I This course provides an introduction to analog and digital communications systems. The bandpass transmission of analog data is motivated and typical systems are analyzed with respect to bandwidth considerations and implementation techniques. Baseband and passband digital transmission systems are introduced and investigated. Pulse shaping and intersymbol interference criteria are developed in relation to the pulse rate transmission limits of bandlimited channels. Finally, digital carrier systems and line coding are introduced in conjunction with applications to modern modem transmission schemes. Recommended background: MA 1024 and ECE 2312. Suggested background: ECE 2305.
 
-ECE 3311. Principles of Communication Systems Cat. I This course provides an introduction to analog and digital communications systems. The bandpass transmission of analog data is motivated and typical systems are analyzed with respect to bandwidth considerations and implementation techniques. Baseband and passband digital transmission systems are introduced and investigated. Pulse shaping and intersymbol interference criteria are developed in relation to the pulse rate transmission limits of bandlimited channels. Finally, digital carrier systems and line coding are introduced in conjunction with applications to modern modem transmission schemes. Recommended background: MA 1024 and ECE 2312. Suggested background: ECE 2305.
+   ECE 4305. Software-Defined Radio Systems and Analysis [Online Lectures]. Cat. I This course provides students with hands-on exposure to the design and implementation of modern digital communication systems using software-defined radio technology. The prototyping and real-time experimentation of these systems via software-defined radio will enable greater flexibility in the assessment of design trade-offs as well as the illustration of ?real world? operational behavior. Performance comparisons with quantitative analytical techniques will be conducted in order to reinforce digital communication system design concepts. In addition to laboratory modules, a final course project will synthesize topics covered in class. Course topics include software-defined radio architectures and implementations, digital signaling and data transmission analysis in noise, digital receiver structures (matched filtering, correlation), multicarrier communication techniques, radio frequency spectrum sensing and identification (energy detection, matched filtering), and fundamentals of radio resource management. Recommended background: ECE 3311, MA 2621, familiarity with Simulink, familiarity with general programming.
 
-ECE 4305. Software-Defined Radio Systems and Analysis [Online Lectures]. Cat. I This course provides students with hands-on exposure to the design and implementation of modern digital communication systems using software-defined radio technology. The prototyping and real-time experimentation of these systems via software-defined radio will enable greater flexibility in the assessment of design trade-offs as well as the illustration of ?real world? operational behavior. Performance comparisons with quantitative analytical techniques will be conducted in order to reinforce digital communication system design concepts. In addition to laboratory modules, a final course project will synthesize topics covered in class. Course topics include software-defined radio architectures and implementations, digital signaling and data transmission analysis in noise, digital receiver structures (matched filtering, correlation), multicarrier communication techniques, radio frequency spectrum sensing and identification (energy detection, matched filtering), and fundamentals of radio resource management. Recommended background: ECE 3311, MA 2621, familiarity with Simulink, familiarity with general programming.
+   ECE 502. Analysis of Probabilistic Signals and Systems Applications of probability theory and its engineering applications. Random variables, distribution and density functions. Functions of random variables, moments and characteristic functions. Sequences of random variables, stochastic convergence and the central limit theorem. Concept of a stochastic process, stationary processes and ergodicity. Correlation functions, spectral analysis and their application to linear systems. Mean square estimation. (Prerequisite: Undergraduate course in signals and systems.)
 
-ECE 502. Analysis of Probabilistic Signals and Systems Applications of probability theory and its engineering applications. Random variables, distribution and density functions. Functions of random variables, moments and characteristic functions. Sequences of random variables, stochastic convergence and the central limit theorem. Concept of a stochastic process, stationary processes and ergodicity. Correlation functions, spectral analysis and their application to linear systems. Mean square estimation. (Prerequisite: Undergraduate course in signals and systems.)
+   ECE 503. Digital Signal Processing [Online Lectures]. Discrete-time signals and systems, frequency analysis, sampling of continuous time signals, the z-transform, implementation of discrete time systems, the discrete Fourier transform, fast Fourier transform algorithms, filter design techniques. (Prerequisites: Courses in complex variables, basic signals and systems.)  
 
-ECE 503. Digital Signal Processing [Online Lectures]. Discrete-time signals and systems, frequency analysis, sampling of continuous time signals, the z-transform, implementation of discrete time systems, the discrete Fourier transform, fast Fourier transform algorithms, filter design techniques. (Prerequisites: Courses in complex variables, basic signals and systems.)
-
-ECE 5312. Modern Digital Communications [Online Lectures]. This course introduces a rigorous analytical treatment of modern digital communication systems, including digital modulation, demodulation, and optimal receiver design. Error performance analysis of these communication systems when operating over either noisy or band-limited channels will be conducted. Advanced topics to be covered include a subset of the following: MIMO, fading channels, multiuser communications, spread spectrum systems, and/or multicarrier transmission. (Prerequisites: An understanding of probability and random processes theory (ECE 502 or equivalent); an understanding of various analog and digital (de)modulation techniques (ECE 3311 or equivalent); familiarity with MATLAB programming.)
+   ECE 5312. Modern Digital Communications [Online Lectures]. This course introduces a rigorous analytical treatment of modern digital communication systems, including digital modulation, demodulation, and optimal receiver design. Error performance analysis of these communication systems when operating over either noisy or band-limited channels will be conducted. Advanced topics to be covered include a subset of the following: MIMO, fading channels, multiuser communications, spread spectrum systems, and/or multicarrier transmission. (Prerequisites: An understanding of probability and random processes theory (ECE 502 or equivalent); an understanding of various analog and digital (de)modulation techniques (ECE 3311 or equivalent); familiarity with MATLAB programming.)  
 
 ### Advised Ph.D. Dissertations
-
-Le Wang. Hybrid DES-based Vehicular Network Simulator with Multichannel Operations. April 2019. Sponsor: Mathworks.
-Paulo Victor Ferreira. SRML: Space Radio Machine Learning. May 2017. Sponsor: Brazilian Science Without Borders Program.
-Bengi Aygun. Distributed Adaptation Techniques for Connected Vehicles. August 2016. Sponsor: Turkish Ministry of Education.
-Travis Collins. Enabling 5G Technologies. January 2017. Sponsors: MathWorks, National Science Foundation.
-Steven Olivieri. Investigating the Security of Near Field Communication. May 2015.
-Zhu Fu. Digital Pre-distortion for Interference Reduction in Dynamic Spectrum Access Networks. April 2014.
-Raquel Machado. Sparsening Filter Design and Software Defined Radio Applications. October 2014. Sponsor: Analog Devices.
-Sean Rocke. On Random Sampling for Compliance Monitoring in Opportunistic Spectrum Access Networks. May 2013. Sponsors: Fulbright Foundation, Toyota InfoTechnology Center USA.
-Di Pu. Primary User Emulation Detection in Cognitive Radio Networks. May 2013. Sponsor: Mathworks.
-Si Chen. Vehicular Dynamic Spectrum Access: Using Cognitive Radio for Automobile Networks. October 2012. Sponsor: Toyota InfoTechnology Center USA.
-Srikanth Pagadarai. Wireless Communications and Spectrum Characterization in Impaired Channel Environments. October 2011. Sponsors: National Science Foundation, Toyota InfoTechnology Center USA, Office of Naval Research.
+Le Wang. Hybrid DES-based Vehicular Network Simulator with Multichannel Operations. April 2019. Sponsor: Mathworks.  
+Paulo Victor Ferreira. SRML: Space Radio Machine Learning. May 2017. Sponsor: Brazilian Science Without Borders Program.  
+Bengi Aygun. Distributed Adaptation Techniques for Connected Vehicles. August 2016. Sponsor: Turkish Ministry of Education.  
+Travis Collins. Enabling 5G Technologies. January 2017. Sponsors: MathWorks, National Science Foundation.  
+Steven Olivieri. Investigating the Security of Near Field Communication. May 2015.  
+Zhu Fu. Digital Pre-distortion for Interference Reduction in Dynamic Spectrum Access Networks. April 2014.  
+Raquel Machado. Sparsening Filter Design and Software Defined Radio Applications. October 2014. Sponsor: Analog Devices.  
+Sean Rocke. On Random Sampling for Compliance Monitoring in Opportunistic Spectrum Access Networks. May 2013. Sponsors: Fulbright Foundation, Toyota InfoTechnology Center USA.  
+Di Pu. Primary User Emulation Detection in Cognitive Radio Networks. May 2013. Sponsor: Mathworks.  
+Si Chen. Vehicular Dynamic Spectrum Access: Using Cognitive Radio for Automobile Networks. October 2012. Sponsor: Toyota InfoTechnology Center USA.  
+Srikanth Pagadarai. Wireless Communications and Spectrum Characterization in Impaired Channel Environments. October 2011. Sponsors: National Science  Foundation, Toyota InfoTechnology Center USA, Office of Naval Research.
 
 ### Advised M.S. Theses
-
-Andrew Radlbeck. Machine Learning Based Action Recognition to Understand Distracted Driving. December 2019.
-Peter Morales. Games on Graphs: Making Decisions in Social and Biological Networks. December 2019.
-Galahad Wernsing. Programmable Testbed for Bluetooth Experimentation. November 2019. Sponsor: octoScope.
-Tasnim Rahman. Optimization of Cross-Layer Network Data based on Application Requirements. August 2019.
-Kyle McClintick. Diversity Characterization of Wireless Channels within Challenged Transmission Environments. December 2018. Sponsor: MITRE.
-Max Li. Deep Learning for Space Communications and Navigation (SCaN) Testbed. December 2018. Sponsor: NASA Glenn Research Center.
-Jabari Stegall. Securing Anonymous Data Exchanges in Vehicular Networking Environments. December 2018. Sponsor: Bill & Melinda Gates Scholarship Program.
-Jonas Rogers. GNSS and Inertial Fused Navigation Filter Simulation. November 2017. Sponsor: MITRE.
-Kuldeep Gill. Cognitive Radio Connectivity for Railway Transportation Networks. December 2017. Sponsor: National Science Foundation.
-Nicholas DeMarinis. Securing Cellular Applications from Malicious Attacks. May 2015.
-Cecilia Franzini. Spectrally Agile Waveforms for Ground Penetrating Radar Systems. May 2015. Sponsor: MITRE.
-Nathan Ferreira. A Framework for Assessing Software Defined Radio System Performance. May 2015. Sponsor: MITRE.
-Hristos Giannopoulos. Localization of Malicious Electronic Control Units on CANBUS Network using Channel Feature Classification. January 2017. Sponsor: MITRE.
-Guilherme Meira. Stereo Vision-based Autonomous Vehicle Navigation. May 2016. Sponsor: Brazilian Science Without Borders Program.
-Matthew Allen. Model-Driven Design of FPGA-Based Software-Defined Radio Systems. July 2014. Sponsor: Raytheon.
-Amit Sail. Hardware Implementation of Filtering Based Sidelobe Suppression for Spectrally Agile Multicarrier based Cognitive Radio Systems. January 2013.
-Harika Velamala. Filter Bank Multicarrier Modulation for Spectrally Agile Waveform Design. May 2013.
-Travis Collins. Implementation and Analysis of Spectral Subtraction and Signal Separation in Deterministic Wide-Band Anti-Jamming Scenarios. May 2013. Sponsor: Office of Naval Research.
-Nathan Olivarez. Mitigating the Effects of Ionospheric Scintillation on GPS Carrier Recovery. May 2013.
-Le Wang. Detection of Man-in-the-middle Attacks Using Physical Layer Wireless Security Techniques. July 2013.
-Devin Kelly. A Practical Distributed Spectrum Sensing System. April 2011. Sponsor: MIT Lincoln Laboratory.
-Steven Olivieri. Modular FPGA-Based Software Defined Radio for CubeSats. April 2011. Sponsor: COSMIAC.
-Michael J. Leferman. Rapid Prototyping Interface for Software Defined Radio Experimentation. January 2010. Sponsor: Mathworks.
-Si Chen. Cross-Layer Optimization and Dynamic Spectrum Access for Distributed Wireless Networks. October 2009.
-Di Pu. Frequency Rendezvous and Physical Layer Network Coding for Distributed Wireless Networks. October 2009.
-Kevin M. Bobrowski. Practical Implementation Considerations for Spectrally Agile Waveforms in Cognitive Radio. September 2009.
-Zhou Yuan. Sidelobe Suppression and Agile Transmission Techniques for Multicarrier-based Cognitive Radio Systems. May 2009.
+Andrew Radlbeck. Machine Learning Based Action Recognition to Understand Distracted Driving. December 2019.  
+Peter Morales. Games on Graphs: Making Decisions in Social and Biological Networks. December 2019.  
+Galahad Wernsing. Programmable Testbed for Bluetooth Experimentation. November 2019. Sponsor: octoScope.  
+Tasnim Rahman. Optimization of Cross-Layer Network Data based on Application Requirements. August 2019.  
+Kyle McClintick. Diversity Characterization of Wireless Channels within Challenged Transmission Environments. December 2018. Sponsor: MITRE.  
+Max Li. Deep Learning for Space Communications and Navigation (SCaN) Testbed. December 2018. Sponsor: NASA Glenn Research Center.  
+Jabari Stegall. Securing Anonymous Data Exchanges in Vehicular Networking Environments. December 2018. Sponsor: Bill & Melinda Gates Scholarship Program.  
+Jonas Rogers. GNSS and Inertial Fused Navigation Filter Simulation. November 2017. Sponsor: MITRE.  
+Kuldeep Gill. Cognitive Radio Connectivity for Railway Transportation Networks. December 2017. Sponsor: National Science Foundation.  
+Nicholas DeMarinis. Securing Cellular Applications from Malicious Attacks. May 2015.  
+Cecilia Franzini. Spectrally Agile Waveforms for Ground Penetrating Radar Systems. May 2015. Sponsor: MITRE.  
+Nathan Ferreira. A Framework for Assessing Software Defined Radio System Performance. May 2015. Sponsor: MITRE.  
+Hristos Giannopoulos. Localization of Malicious Electronic Control Units on CANBUS Network using Channel Feature Classification. January 2017. Sponsor: MITRE.  
+Guilherme Meira. Stereo Vision-based Autonomous Vehicle Navigation. May 2016. Sponsor: Brazilian Science Without Borders Program.  
+Matthew Allen. Model-Driven Design of FPGA-Based Software-Defined Radio Systems. July 2014. Sponsor: Raytheon.  
+Amit Sail. Hardware Implementation of Filtering Based Sidelobe Suppression for Spectrally Agile Multicarrier based Cognitive Radio Systems. January 2013.  
+Harika Velamala. Filter Bank Multicarrier Modulation for Spectrally Agile Waveform Design. May 2013.  
+Travis Collins. Implementation and Analysis of Spectral Subtraction and Signal Separation in Deterministic Wide-Band Anti-Jamming Scenarios. May 2013. Sponsor: Office of Naval Research.  
+Nathan Olivarez. Mitigating the Effects of Ionospheric Scintillation on GPS Carrier Recovery. May 2013.  
+Le Wang. Detection of Man-in-the-middle Attacks Using Physical Layer Wireless Security Techniques. July 2013.  
+Devin Kelly. A Practical Distributed Spectrum Sensing System. April 2011. Sponsor: MIT Lincoln Laboratory.  
+Steven Olivieri. Modular FPGA-Based Software Defined Radio for CubeSats. April 2011. Sponsor: COSMIAC.  
+Michael J. Leferman. Rapid Prototyping Interface for Software Defined Radio Experimentation. January 2010. Sponsor: Mathworks.  
+Si Chen. Cross-Layer Optimization and Dynamic Spectrum Access for Distributed Wireless Networks. October 2009.  
+Di Pu. Frequency Rendezvous and Physical Layer Network Coding for Distributed Wireless Networks. October 2009.  
+Kevin M. Bobrowski. Practical Implementation Considerations for Spectrally Agile Waveforms in Cognitive Radio. September 2009.  
+Zhou Yuan. Sidelobe Suppression and Agile Transmission Techniques for Multicarrier-based Cognitive Radio Systems. May 2009.  
 
 ### Summer Schools and Workshops
 
@@ -465,164 +460,126 @@ Zhou Yuan. Sidelobe Suppression and Agile Transmission Techniques for Multicarri
     3 Academic and Conference Papers
 
 ### Blogs, Websites, and on-line Books
-
-    ["Wireless Pi" Blog by Dr Qasim Chaudhari](https://wirelesspi.com/)
-    ["The Scientist and Engineer's Guide to DSP" (free book)](http://www.dspguide.com/)
-    ["Complex to Real" Blog](http://complextoreal.com/)
-    ["DSP Related" Blog](https://www.dsprelated.com/)
-    ["Mathematics of the DFT" (free book)](https://www.dsprelated.com/freebooks/mdft/)
-    ["Introduction to Digital Filters" (free book)](https://www.dsprelated.com/freebooks/filters/)
-    [NI Application Note "What is I/Q Data?"](http://www.ni.com/tutorial/4805/en/)
-    ["Quadrature Signals: Complex, But Not Complicated" by Richard Lyons (DSP Guru)](http://dspguru.com/files/QuadSignals.pdf)
-    ["Quadrature Signals: Complex, But Not Complicated" by Richard Lyons (IEEE)]https://www.ieee.li/pdf/essay/quadrature_signals.pdf
-    [Free SDR Book from The MathWorks](http://www.desktopsdr.com/)
-    [GNU Radio Suggested Reading](https://wiki.gnuradio.org/index.php/SuggestedReading)
+["Wireless Pi" Blog by Dr Qasim Chaudhari](https://wirelesspi.com/)  
+["The Scientist and Engineer's Guide to DSP" (free book)](http://www.dspguide.com/)    
+["Complex to Real" Blog](http://complextoreal.com/)  
+["DSP Related" Blog](https://www.dsprelated.com/)  
+["Mathematics of the DFT" (free book)](https://www.dsprelated.com/freebooks/mdft/)  
+["Introduction to Digital Filters" (free book)](https://www.dsprelated.com/freebooks/filters/)  
+[NI Application Note "What is I/Q Data?"](http://www.ni.com/tutorial/4805/en/)  
+["Quadrature Signals: Complex, But Not Complicated" by Richard Lyons (DSP Guru)](http://dspguru.com/files/QuadSignals.pdf)  
+["Quadrature Signals: Complex, But Not Complicated" by Richard Lyons (IEEE)]https://www.ieee.li/pdf/essay/quadrature_signals.pdf)  
+[Free SDR Book from The MathWorks](http://www.desktopsdr.com/)  
+[GNU Radio Suggested Reading](https://wiki.gnuradio.org/index.php/SuggestedReading)  
 
 ### Textbooks
 ### Digital Wireless Communications
+Guide to Wireless Communications (3rd Edition) by Jorge Olenewa  
+ https://www.amazon.com/Guide-Wireless-Communications-Jorge-Olenewa/dp/1111307318/
 
-    Guide to Wireless Communications (3rd Edition) by Jorge Olenewa
+Wireless Communications: Principles and Practice (2nd Edition) by Theodore S. Rappaport  
+ https://www.amazon.com/Wireless-Communications-Principles-Practice-2nd/dp/0130422320/  
 
-    https://www.amazon.com/Guide-Wireless-Communications-Jorge-Olenewa/dp/1111307318/
+Wireless Communications from the Ground Up: An SDR Perspective (2nd Edition) by Qasim Chaudhari  
+ https://wirelesspi.com/  
+ https://wirelesspi.com/book/  
+ https://www.amazon.com/gp/product/1729732232/  
 
-    Wireless Communications: Principles and Practice (2nd Edition) by Theodore S. Rappaport
+Digital Communications: Fundamentals and Applications (2nd Edition) by Bernard Sklar  
+ https://www.amazon.com/Digital-Communications-Fundamentals-Applications-2nd/dp/0130847887/  
 
-    https://www.amazon.com/Wireless-Communications-Principles-Practice-2nd/dp/0130422320/
+Digital Communications (5th Edition) by John Proakis, Masoud Salehi  
+ https://www.amazon.com/Digital-Communications-5th-John-Proakis/dp/0072957166/  
 
-    Wireless Communications from the Ground Up: An SDR Perspective (2nd Edition) by Qasim Chaudhari
+Digital and Analog Communication Systems (8th Edition) by Leon W. Couch  
+ https://www.amazon.com/Digital-Analog-Communication-Systems-8th/dp/0132915383/  
 
-    https://wirelesspi.com/
-    https://wirelesspi.com/book/
-    https://www.amazon.com/gp/product/1729732232/
+Digital Communication Systems Engineering with Software-Defined Radio by Alexander Wyglinski, Di Pu  
+ https://www.amazon.com/Digital-Communication-Engineering-Software-Defined-Communications/dp/1608075257/
 
-    Digital Communications: Fundamentals and Applications (2nd Edition) by Bernard Sklar
+Cognitive Radio Communications and Networks: Principles and Practice by Alexander Wyglinski, Maziar Nekovee, Thomas Hou  
+ https://www.amazon.com/Cognitive-Radio-Communications-Networks-Principles/dp/0123747155/  
 
-    https://www.amazon.com/Digital-Communications-Fundamentals-Applications-2nd/dp/0130847887/
+Modern Digital and Analog Communication Systems (4th Edition) by B. P. Lathi,‎ Zhi Ding  
+ https://www.amazon.com/Digital-Communication-Electrical-Computer-Engineering/dp/0195331451/  
 
-    Digital Communications (5th Edition) by John Proakis, Masoud Salehi
+Digital Communication (3rd Edition) by John R. Barry, Edward A. Lee, David G. Messerschmitt  
+ https://www.amazon.com/Digital-Communication-John-R-Barry/dp/0792375483/  
 
-    https://www.amazon.com/Digital-Communications-5th-John-Proakis/dp/0072957166/
+Digital Communications with Emphasis on Data Modems: Theory, Analysis, Design, Simulation, Testing, and Applications by Richard W. Middlestead  
+ https://www.amazon.com/Digital-Communications-Emphasis-Data-Modems/dp/0470408529/  
 
-    Digital and Analog Communication Systems (8th Edition) by Leon W. Couch
+Introduction to Analog and Digital Communications (2nd Edition) by Simon Haykin, Michael Moher  
+ https://www.amazon.com/Introduction-Analog-Digital-Communications/dp/0471432229/  
 
-    https://www.amazon.com/Digital-Analog-Communication-Systems-8th/dp/0132915383/
+Wireless Communications (2nd Edition) by Andreas F. Molisch  
+ https://www.amazon.com/Wireless-Communications-Andreas-F-Molisch/dp/0470741864/  
 
-    Digital Communication Systems Engineering with Software-Defined Radio by Alexander Wyglinski, Di Pu
+Introduction to Wireless Digital Communication: A Signal Processing Perspective by Robert W. Heath Jr.  
+ https://www.amazon.com/Introduction-Wireless-Digital-Communication-Perspective/dp/0134431790/  
 
-    https://www.amazon.com/Digital-Communication-Engineering-Software-Defined-Communications/dp/1608075257/
+Communications Receivers: Principles and Design (4th Edition) by Ulrich L. Rohde, Jerry C. Whitaker, Hans Zahnd  
+ https://www.amazon.com/Communications-Receivers-Principles-Design-Fourth/dp/0071843337/  
 
-    Cognitive Radio Communications and Networks: Principles and Practice by Alexander Wyglinski, Maziar Nekovee, Thomas Hou
-
-    https://www.amazon.com/Cognitive-Radio-Communications-Networks-Principles/dp/0123747155/
-
-    Modern Digital and Analog Communication Systems (4th Edition) by B. P. Lathi,‎ Zhi Ding
-
-    https://www.amazon.com/Digital-Communication-Electrical-Computer-Engineering/dp/0195331451/
-
-    Digital Communication (3rd Edition) by John R. Barry, Edward A. Lee, David G. Messerschmitt
-
-    https://www.amazon.com/Digital-Communication-John-R-Barry/dp/0792375483/
-
-    Digital Communications with Emphasis on Data Modems: Theory, Analysis, Design, Simulation, Testing, and Applications by Richard W. Middlestead
-
-    https://www.amazon.com/Digital-Communications-Emphasis-Data-Modems/dp/0470408529/
-
-    Introduction to Analog and Digital Communications (2nd Edition) by Simon Haykin, Michael Moher
-
-    https://www.amazon.com/Introduction-Analog-Digital-Communications/dp/0471432229/
-
-    Wireless Communications (2nd Edition) by Andreas F. Molisch
-
-    https://www.amazon.com/Wireless-Communications-Andreas-F-Molisch/dp/0470741864/
-
-    Introduction to Wireless Digital Communication: A Signal Processing Perspective by Robert W. Heath Jr.
-
-    https://www.amazon.com/Introduction-Wireless-Digital-Communication-Perspective/dp/0134431790/
-
-    Communications Receivers: Principles and Design (4th Edition) by Ulrich L. Rohde, Jerry C. Whitaker, Hans Zahnd
-
-    https://www.amazon.com/Communications-Receivers-Principles-Design-Fourth/dp/0071843337/
-
-    Synchronization in Digital Communication Systems by Fuyun Ling, John Proakis
-
-    https://www.amazon.com/Synchronization-Digital-Communication-Systems-Fuyun/dp/110711473X/
+ Synchronization in Digital Communication Systems by Fuyun Ling, John Proakis  
+https://www.amazon.com/Synchronization-Digital-Communication-Systems-Fuyun/dp/110711473X/
 
 ### Digital Signal Processing (DSP)
+Understanding Digital Signal Processing (3rd Edition) by Richard G. Lyons  
+ https://www.amazon.com/Understanding-Digital-Signal-Processing-3rd/dp/0137027419/
 
-    Understanding Digital Signal Processing (3rd Edition) by Richard G. Lyons
+Discrete-Time Signal Processing (3rd Edition) by Alan V. Oppenheim, Ronald W. Schafer  
+ https://www.amazon.com/Discrete-Time-Signal-Processing-3rd-Prentice-Hall/dp/0131988425/
 
-    https://www.amazon.com/Understanding-Digital-Signal-Processing-3rd/dp/0137027419/
+Digital Signal Processing (4th Edition) by John G. Proakis, Dimitris K Manolakis  
+ https://www.amazon.com/Digital-Signal-Processing-John-Proakis/dp/0131873741/  
 
-    Discrete-Time Signal Processing (3rd Edition) by Alan V. Oppenheim, Ronald W. Schafer
+Digital Signal Processing in Modern Communication Systems by Andreas Schwarzinger  
+ https://www.amazon.com/Digital-Signal-Processing-Communication-Systems/dp/0988873508/
 
-    https://www.amazon.com/Discrete-Time-Signal-Processing-3rd-Prentice-Hall/dp/0131988425/
+Digital Signal Processing 101: Everything You Need to Know to Get Started (2nd Edition) by Michael Parker  
+ https://www.amazon.com/Digital-Signal-Processing-101-Second/dp/0128114533/
 
-    Digital Signal Processing (4th Edition) by John G. Proakis, Dimitris K Manolakis
-
-    https://www.amazon.com/Digital-Signal-Processing-John-Proakis/dp/0131873741/
-
-    Digital Signal Processing in Modern Communication Systems by Andreas Schwarzinger
-
-    https://www.amazon.com/Digital-Signal-Processing-Communication-Systems/dp/0988873508/
-
-    Digital Signal Processing 101: Everything You Need to Know to Get Started (2nd Edition) by Michael Parker
-
-    https://www.amazon.com/Digital-Signal-Processing-101-Second/dp/0128114533/
-
-    Think DSP: Digital Signal Processing in Python by Allen B. Downey
-
-    https://www.amazon.com/Think-DSP-Digital-Signal-Processing/dp/1491938455/
+Think DSP: Digital Signal Processing in Python by Allen B. Downey  
+ https://www.amazon.com/Think-DSP-Digital-Signal-Processing/dp/1491938455/  
 
 ### Software Defined Radio (SDR)
+Software-Defined Radio for Engineers by Travis F. Collins, Robin Getz, Di Pu, and Alexander M. Wyglinski  
+ https://www.analog.com/en/education/education-library/software-defined-radio-for-engineers.html  
 
-    Software-Defined Radio for Engineers by Travis F. Collins, Robin Getz, Di Pu, and Alexander M. Wyglinski
+Software Receiver Design: Build your Own Digital Communication System in Five Easy Steps by C. Richard Johnson Jr, William A. Sethares, Andrew G. Klein  
+ https://www.amazon.com/Software-Receiver-Design-Digital-Communication/dp/0521189446/  
 
-    https://www.analog.com/en/education/education-library/software-defined-radio-for-engineers.html
+Software Defined Radio using MATLAB & Simulink and the RTL-SDR by Robert W Stewart, Kenneth W Barlee, Dale S W Atkinson  
+ http://www.desktopsdr.com/  
+ https://www.amazon.com/Software-Defined-MATLAB-Simulink-RTL-SDR/dp/0992978718/  
 
-    Software Receiver Design: Build your Own Digital Communication System in Five Easy Steps by C. Richard Johnson Jr, William A. Sethares, Andrew G. Klein
+### Radio Frequency (RF) Electronics/Systems  
 
-    https://www.amazon.com/Software-Receiver-Design-Digital-Communication/dp/0521189446/
+RF Microelectronics (2nd Edition) by Behzad Razavi  
+ https://www.amazon.com/Microelectronics-Communications-Engineering-Technologies-Rappaport/dp/0137134738/  
 
-    Software Defined Radio using MATLAB & Simulink and the RTL-SDR by Robert W Stewart, Kenneth W Barlee, Dale S W Atkinson
-	
-    http://www.desktopsdr.com/
-    https://www.amazon.com/Software-Defined-MATLAB-Simulink-RTL-SDR/dp/0992978718/
+Wireless Receiver Design for Digital Communications (2nd Edition) by Kevin McClaning  
+ https://www.amazon.com/Wireless-Receiver-Digital-Communications-Telecommunications/dp/1891121804/  
 
-### Radio Frequency (RF) Electronics/Systems
-
-    RF Microelectronics (2nd Edition) by Behzad Razavi
-
-    https://www.amazon.com/Microelectronics-Communications-Engineering-Technologies-Rappaport/dp/0137134738/
-
-    Wireless Receiver Design for Digital Communications (2nd Edition) by Kevin McClaning
-
-    https://www.amazon.com/Wireless-Receiver-Digital-Communications-Telecommunications/dp/1891121804/
-
-    Microwave and RF Design of Wireless Systems by David M. Pozar
-
-    https://www.amazon.com/Microwave-Rf-Design-Wireless-Systems/dp/0471322822/
+Microwave and RF Design of Wireless Systems by David M. Pozar  
+ https://www.amazon.com/Microwave-Rf-Design-Wireless-Systems/dp/0471322822/  
 
 ### Amateur Radio and ARRL
 
-    The ARRL 2018 Handbook for Radio Communications
+The ARRL 2018 Handbook for Radio Communications  
+  http://www.arrl.org/arrl-handbook-2018  
+  https://www.amazon.com/ARRL-Handbook-Radio-Communications-Softcover/dp/1625950713/  
+  https://www.amazon.com/ARRL-Handbook-Radio-Communications-Hardcover/dp/1625950721/  
 
-    http://www.arrl.org/arrl-handbook-2018
-    https://www.amazon.com/ARRL-Handbook-Radio-Communications-Softcover/dp/1625950713/
-    https://www.amazon.com/ARRL-Handbook-Radio-Communications-Hardcover/dp/1625950721/
+Software Defined Radio: for Amateur Radio Operators and Short Wave Listeners by Andrew Barron  
+  https://www.amazon.com/Software-Defined-Radio-Operators-Listeners/dp/1534992421/
 
-    Software Defined Radio: for Amateur Radio Operators and Short Wave Listeners by Andrew Barron
-
-    https://www.amazon.com/Software-Defined-Radio-Operators-Listeners/dp/1534992421/
-
-    An Introduction to HF Software Defined Radio: SDR for Amateur Radio Operators by Andrew Barron ZL3DW
-
-    https://www.amazon.com/introduction-Software-Defined-Radio-Operators/dp/1500119938/
+An Introduction to HF Software Defined Radio: SDR for Amateur Radio Operators by Andrew Barron ZL3DW  
+ https://www.amazon.com/introduction-Software-Defined-Radio-Operators/dp/1500119938/ 
 
 ### Academic and Conference Papers
-[Spectrum Sensing on LTE Femtocells for GSM Spectrum Re-Farming Using Xilinx FPGAs](http://www2.warwick.ac.uk/fac/sci/eng/staff/saf/papers/sdrforum2009.pdf)
-
-[Ship Detection with DVB-T Software Defined Passive Radar](https://kb.ettus.com/Ship_Detection_with_DVB-T_Software_Defined_Passive_Radar)
-
-https://wiki.gnuradio.org/index.php/AcademicPapers
-
-http://ieeexplore.ieee.org/Xplore/home.jsp
+[Spectrum Sensing on LTE Femtocells for GSM Spectrum Re-Farming Using Xilinx FPGAs](http://www2.warwick.ac.uk/fac/sci/eng/staff/saf/papers/sdrforum2009.pdf)  
+[Ship Detection with DVB-T Software Defined Passive Radar](https://kb.ettus.com/Ship_Detection_with_DVB-T_Software_Defined_Passive_Radar)  
+https://wiki.gnuradio.org/index.php/AcademicPapers  
+http://ieeexplore.ieee.org/Xplore/home.jsp 
