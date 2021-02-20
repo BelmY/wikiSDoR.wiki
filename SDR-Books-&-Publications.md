@@ -367,7 +367,7 @@ You may download the book in its entirety here in zip format, The Scientist & En
       Glossary
       Index
 
-## Publications, Teaching & Courses. Wireless Innovation Laboratory at WPI
+## 9. Publications, Teaching & Courses. Wireless Innovation Laboratory at WPI
 ***
 ![](https://www.wireless.wpi.edu/wp-content/themes/wpi_labs/img/wpi-logo.png)
 
@@ -487,3 +487,15 @@ Zhou Yuan. Sidelobe Suppression and Agile Transmission Techniques for Multicarri
     Second International Workshop on Vehicular Security (V-SEC 2017)
     Second International Workshop on Cognitive Radio and Electromagnetic Spectrum Security (CRESS 2015)
     First International Workshop on Cognitive Radio and Electromagnetic Spectrum Security (CRESS 2014)
+
+
+## 10. Knowledge Base and Suggested Readings by Ettus Research
+***
+![](https://avatars3.githubusercontent.com/u/125709?s=280&v=4)
+
+[Knowledge Base](https://kb.ettus.com/Knowledge_Base)
+
+[Suggested Readings by Ettus Research](https://kb.ettus.com/index.php?title=Suggested_Reading&action=pdfbook&format=single)
+
+### Contents
+
