@@ -114,7 +114,7 @@ This practical guide outlines workflows and capabilities that allow you to:
 * Model and simulate advanced, digitally controlled RF transceivers
 * Prototype and test algorithm designs on commercial SDR platforms
 
-# Book (Course) 5. Introductory Communication Systems Course Using SDR
+## Book (Course) 5. Introductory Communication Systems Course Using SDR
 ***
 Cory Prust (2019). Introductory Communication Systems Course Using SDR, MATLAB Central File Exchange. Retrieved August 12, 2019.
 
@@ -473,7 +473,7 @@ Zhou Yuan. Sidelobe Suppression and Agile Transmission Techniques for Multicarri
 [GNU Radio Suggested Reading](https://wiki.gnuradio.org/index.php/SuggestedReading)  
 
 ### Textbooks
-### Digital Wireless Communications
+#### Digital Wireless Communications
 Guide to Wireless Communications (3rd Edition) by Jorge Olenewa  
  https://www.amazon.com/Guide-Wireless-Communications-Jorge-Olenewa/dp/1111307318/
 
@@ -524,7 +524,7 @@ Communications Receivers: Principles and Design (4th Edition) by Ulrich L. Rohde
  Synchronization in Digital Communication Systems by Fuyun Ling, John Proakis  
 https://www.amazon.com/Synchronization-Digital-Communication-Systems-Fuyun/dp/110711473X/
 
-### Digital Signal Processing (DSP)
+#### Digital Signal Processing (DSP)
 Understanding Digital Signal Processing (3rd Edition) by Richard G. Lyons  
  https://www.amazon.com/Understanding-Digital-Signal-Processing-3rd/dp/0137027419/
 
@@ -543,7 +543,7 @@ Digital Signal Processing 101: Everything You Need to Know to Get Started (2nd E
 Think DSP: Digital Signal Processing in Python by Allen B. Downey  
  https://www.amazon.com/Think-DSP-Digital-Signal-Processing/dp/1491938455/  
 
-### Software Defined Radio (SDR)
+#### Software Defined Radio (SDR)
 Software-Defined Radio for Engineers by Travis F. Collins, Robin Getz, Di Pu, and Alexander M. Wyglinski  
  https://www.analog.com/en/education/education-library/software-defined-radio-for-engineers.html  
 
@@ -554,7 +554,7 @@ Software Defined Radio using MATLAB & Simulink and the RTL-SDR by Robert W Stewa
  http://www.desktopsdr.com/  
  https://www.amazon.com/Software-Defined-MATLAB-Simulink-RTL-SDR/dp/0992978718/  
 
-### Radio Frequency (RF) Electronics/Systems  
+#### Radio Frequency (RF) Electronics/Systems  
 
 RF Microelectronics (2nd Edition) by Behzad Razavi  
  https://www.amazon.com/Microelectronics-Communications-Engineering-Technologies-Rappaport/dp/0137134738/  
@@ -565,7 +565,7 @@ Wireless Receiver Design for Digital Communications (2nd Edition) by Kevin McCla
 Microwave and RF Design of Wireless Systems by David M. Pozar  
  https://www.amazon.com/Microwave-Rf-Design-Wireless-Systems/dp/0471322822/  
 
-### Amateur Radio and ARRL
+#### Amateur Radio and ARRL
 
 The ARRL 2018 Handbook for Radio Communications  
   http://www.arrl.org/arrl-handbook-2018  
@@ -583,3 +583,4 @@ An Introduction to HF Software Defined Radio: SDR for Amateur Radio Operators by
 [Ship Detection with DVB-T Software Defined Passive Radar](https://kb.ettus.com/Ship_Detection_with_DVB-T_Software_Defined_Passive_Radar)  
 https://wiki.gnuradio.org/index.php/AcademicPapers  
 http://ieeexplore.ieee.org/Xplore/home.jsp 
+
