@@ -11,6 +11,8 @@ Some links and info to (free) SDR related books, courses and references:
 
 ## Book 1. Software-Defined Radio for Engineers, 2018
 ***
+![](https://www.analog.com/-/media/analog/en/education/handbooks-images/sdr2018-cover.jpg?la=en&h=287&w=200)
+
 Software-Defined Radio for Engineers, by Travis F. Collins, Robin Getz, Di Pu, and Alexander M. Wyglinski, 2018, ISBN-13: 978-1-63081-457-1.
 (Analog Devices)
 
@@ -29,9 +31,11 @@ This book is written for both industry practitioners who are seeking to enhance 
 
 The web site sdrforengineers provides supplementary materials for the text, hands on content, labs, assignments, end of chapter questions, that anyone can use or contribute to.
 
-## Book 2. Digital Communication Systems Education via Software-Defined Radio Experimentation
+## Book 2 & WPI Courses. Digital Communication Systems Education via Software-Defined Radio Experimentation
 ***
 Alexander M. Wyglinski, Di Pu, Daniel J. Cullen. “Digital Communication Systems Education via Software-Defined Radio Experimentation.” Proceedings of the 118th ASEE Annual Conference and Exposition (Vancouver, BC, Canada), 26-29 June 2011.
+
+[Excellent teaching resources by WPI](https://www.wireless.wpi.edu/teaching/)
 
 [Link to SDRLABS Textbooks](http://ecewp.ece.wpi.edu/wordpress/wireless/textbooks/sdrlabs/)
 
@@ -54,7 +58,10 @@ The following laboratory guides and source code were employed during the course,
 
 
 ## Book 3. Cognitive Radio Communications and Networks: Principles and Practice
-[TextBook link](http://ecewp.ece.wpi.edu/wordpress/wireless/textbooks/cr-textbook/)
+
+![](https://cpb-us-w2.wpmucdn.com/wp.wpi.edu/dist/9/312/files/2018/10/cog_radio_comms_net-wjmz6r.jpg)
+[TextBook link ](http://ecewp.ece.wpi.edu/wordpress/wireless/textbooks/cr-textbook/)
+
 [Wireles & SDR Publications at WPI](https://www.wireless.wpi.edu/publications/)
 
 ### Contents
