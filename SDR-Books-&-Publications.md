@@ -282,11 +282,11 @@ The MATLAB programs in "MATLAB/Simulink for Digital Communication" authored by W
 
 ## Book 7. Software-Defined Radio Using MATLAB, Simulink, and the RTL-SDR
 ***
-[Software-Defined Radio Using MATLAB, Simulink, and the RTL-SDR (HTML)](https://es.mathworks.com/campaigns/offers/download-rtl-sdr-ebook.html)
+[Software-Defined Radio Using MATLAB, Simulink, and the RTL-SDR (HTML)](https://es.mathworks.com/campaigns/offers/download-rtl-sdr-ebook.html)  
 
-[Software-Defined Radio Using MATLAB, Simulink, and the RTL-SDR (ZIP)]https://es.mathworks.com/content/dam/mathworks/mathworks-dot-com/campaigns/products/offer/files/Software_Defined_Radio_using_MATLAB_Simulink_and_the_RTL-SDR_book.zip)
+[Software-Defined Radio Using MATLAB, Simulink, and the RTL-SDR (ZIP)](https://es.mathworks.com/content/dam/mathworks/mathworks-dot-com/campaigns/products/offer/files/Software_Defined_Radio_using_MATLAB_Simulink_and_the_RTL-SDR_book.zip)  
 
-[Software-Defined Radio Using MATLAB, Simulink, and the RTL-SDR (ZIP with support files, 1,5GB!!!)]https://es.mathworks.com/content/dam/mathworks/mathworks-dot-com/campaigns/products/offer/files/Software_Defined_Radio_using_MATLAB_Simulink_and_the_RTL-SDR_book_and_support_files.zip)
+[Software-Defined Radio Using MATLAB, Simulink, and the RTL-SDR (ZIP with support files, 1,5GB!!!)](https://es.mathworks.com/content/dam/mathworks/mathworks-dot-com/campaigns/products/offer/files/Software_Defined_Radio_using_MATLAB_Simulink_and_the_RTL-SDR_book_and_support_files.zip)  
 
 **(please, register with a valid email)**
 
@@ -297,9 +297,9 @@ RTL-SDR is a popular, low-cost hardware that can receive wireless signals. The R
 Download this free ebook to learn how to receive and analyze wireless signals using RTL-SDR, MATLAB®, and Simulink®.
 
 Key features of this free ebook include:
-    Illustrating how to receive wireless RF signals using RTL-SDR and analyze the signals in time and frequency domains
-    Showing how to use RTL-SDR in conjunction with SDR transmitters to develop a complete communication system
-    Providing an extensive set of DSP-enabled SDR examples to help you get started
+* Illustrating how to receive wireless RF signals using RTL-SDR and analyze the signals in time and frequency domains
+* Showing how to use RTL-SDR in conjunction with SDR transmitters to develop a complete communication system
+* Providing an extensive set of DSP-enabled SDR examples to help you get started
 
 You can either download the ebook and all of the supporting files (including Simulink models, MATLAB scripts, and data files), or you can simply explore the ebook itself without the supporting files.
 
