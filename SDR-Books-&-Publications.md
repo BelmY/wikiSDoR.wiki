@@ -468,7 +468,7 @@ Zhou Yuan. Sidelobe Suppression and Agile Transmission Techniques for Multicarri
 ["Introduction to Digital Filters" (free book)](https://www.dsprelated.com/freebooks/filters/)  
 [NI Application Note "What is I/Q Data?"](http://www.ni.com/tutorial/4805/en/)  
 ["Quadrature Signals: Complex, But Not Complicated" by Richard Lyons (DSP Guru)](http://dspguru.com/files/QuadSignals.pdf)  
-["Quadrature Signals: Complex, But Not Complicated" by Richard Lyons (IEEE)]https://www.ieee.li/pdf/essay/quadrature_signals.pdf)  
+["Quadrature Signals: Complex, But Not Complicated" by Richard Lyons (IEEE)](https://www.ieee.li/pdf/essay/quadrature_signals.pdf)  
 [Free SDR Book from The MathWorks](http://www.desktopsdr.com/)  
 [GNU Radio Suggested Reading](https://wiki.gnuradio.org/index.php/SuggestedReading)  
 
