@@ -59,9 +59,12 @@ The following laboratory guides and source code were employed during the course,
 
 ![](https://cpb-us-w2.wpmucdn.com/wp.wpi.edu/dist/9/312/files/2018/10/cog_radio_comms_net-wjmz6r.jpg?la=en&h=287&w=200)
 
-[TextBook link ](http://ecewp.ece.wpi.edu/wordpress/wireless/textbooks/cr-textbook/)
+[TextBook Official link](http://ecewp.ece.wpi.edu/wordpress/wireless/textbooks/cr-textbook/)
 
-[Wireles & SDR Publications at WPI](https://www.wireless.wpi.edu/publications/)
+[SDR and Cognitive Radio: Implementations & Test-Beds - Presentation at 2013](http://site.ieee.org/benelux-comvt/files/2012/02/utwente_alexw_20130606.pdf)
+
+[Unofficial link to some chapters of TextBook](http://library.nawroz.edu.krd/lib.php?file=2697.pdf)
+
 
 ### Contents
 Cognitive Radio Communications and Networks: Principles and Practice (Academic Press) is an edited textbook and reference guide designed for introducing the telecommunications generalist to the rapidly emerging area of cognitive radio.
