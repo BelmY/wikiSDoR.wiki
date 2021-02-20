@@ -55,6 +55,7 @@ The following laboratory guides and source code were employed during the course,
 
 ## Book 3. Cognitive Radio Communications and Networks: Principles and Practice
 [TextBook link](http://ecewp.ece.wpi.edu/wordpress/wireless/textbooks/cr-textbook/)
+[Wireles & SDR Publications at WPI](https://www.wireless.wpi.edu/publications/)
 
 ### Contents
 Cognitive Radio Communications and Networks: Principles and Practice (Academic Press) is an edited textbook and reference guide designed for introducing the telecommunications generalist to the rapidly emerging area of cognitive radio.
