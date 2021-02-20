@@ -367,6 +367,7 @@ You may download the book in its entirety here in zip format, The Scientist & En
 ## Publications, Teaching & Courses. Wireless Innovation Laboratory at WPI
 ***
 ![](https://www.wireless.wpi.edu/wp-content/themes/wpi_labs/img/wpi-logo.png)
+
 [Excellent teaching resources by WPI WILab](https://www.wireless.wpi.edu/teaching/)
 
 ### Contents
