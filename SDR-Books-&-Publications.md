@@ -619,8 +619,10 @@ Zhou Yuan. Sidelobe Suppression and Agile Transmission Techniques for Multicarri
     https://www.amazon.com/introduction-Software-Defined-Radio-Operators/dp/1500119938/
 
 ### Academic and Conference Papers
+[Spectrum Sensing on LTE Femtocells for GSM Spectrum Re-Farming Using Xilinx FPGAs](http://www2.warwick.ac.uk/fac/sci/eng/staff/saf/papers/sdrforum2009.pdf)
 
-    [Spectrum Sensing on LTE Femtocells for GSM Spectrum Re-Farming Using Xilinx FPGAs](http://www2.warwick.ac.uk/fac/sci/eng/staff/saf/papers/sdrforum2009.pdf)
-    [Ship Detection with DVB-T Software Defined Passive Radar](https://kb.ettus.com/Ship_Detection_with_DVB-T_Software_Defined_Passive_Radar)
-    https://wiki.gnuradio.org/index.php/AcademicPapers
-    http://ieeexplore.ieee.org/Xplore/home.jsp
+[Ship Detection with DVB-T Software Defined Passive Radar](https://kb.ettus.com/Ship_Detection_with_DVB-T_Software_Defined_Passive_Radar)
+
+https://wiki.gnuradio.org/index.php/AcademicPapers
+
+http://ieeexplore.ieee.org/Xplore/home.jsp
