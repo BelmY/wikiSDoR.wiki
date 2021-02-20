@@ -467,29 +467,19 @@ Zhou Yuan. Sidelobe Suppression and Agile Transmission Techniques for Multicarri
 ### Blogs, Websites, and on-line Books
 
     ["Wireless Pi" Blog by Dr Qasim Chaudhari](https://wirelesspi.com/)
-	
     ["The Scientist and Engineer's Guide to DSP" (free book)](http://www.dspguide.com/)
-	
     ["Complex to Real" Blog](http://complextoreal.com/)
-	
     ["DSP Related" Blog](https://www.dsprelated.com/)
-	
     ["Mathematics of the DFT" (free book)](https://www.dsprelated.com/freebooks/mdft/)
-	
     ["Introduction to Digital Filters" (free book)](https://www.dsprelated.com/freebooks/filters/)
-	
     [NI Application Note "What is I/Q Data?"](http://www.ni.com/tutorial/4805/en/)
-	
     ["Quadrature Signals: Complex, But Not Complicated" by Richard Lyons (DSP Guru)](http://dspguru.com/files/QuadSignals.pdf)
-	
     ["Quadrature Signals: Complex, But Not Complicated" by Richard Lyons (IEEE)]https://www.ieee.li/pdf/essay/quadrature_signals.pdf
-	
     [Free SDR Book from The MathWorks](http://www.desktopsdr.com/)
-	
     [GNU Radio Suggested Reading](https://wiki.gnuradio.org/index.php/SuggestedReading)
 
-Textbooks
-Digital Wireless Communications
+### Textbooks
+### Digital Wireless Communications
 
     Guide to Wireless Communications (3rd Edition) by Jorge Olenewa
 
@@ -557,7 +547,7 @@ Digital Wireless Communications
 
     https://www.amazon.com/Synchronization-Digital-Communication-Systems-Fuyun/dp/110711473X/
 
-Digital Signal Processing (DSP)
+### Digital Signal Processing (DSP)
 
     Understanding Digital Signal Processing (3rd Edition) by Richard G. Lyons
 
@@ -583,7 +573,7 @@ Digital Signal Processing (DSP)
 
     https://www.amazon.com/Think-DSP-Digital-Signal-Processing/dp/1491938455/
 
-Software Defined Radio (SDR)
+### Software Defined Radio (SDR)
 
     Software-Defined Radio for Engineers by Travis F. Collins, Robin Getz, Di Pu, and Alexander M. Wyglinski
 
@@ -594,3 +584,43 @@ Software Defined Radio (SDR)
     https://www.amazon.com/Software-Receiver-Design-Digital-Communication/dp/0521189446/
 
     Software Defined Radio using MATLAB & Simulink and the RTL-SDR by Robert W Stewart, Kenneth W Barlee, Dale S W Atkinson
+	
+    http://www.desktopsdr.com/
+    https://www.amazon.com/Software-Defined-MATLAB-Simulink-RTL-SDR/dp/0992978718/
+
+### Radio Frequency (RF) Electronics/Systems
+
+    RF Microelectronics (2nd Edition) by Behzad Razavi
+
+    https://www.amazon.com/Microelectronics-Communications-Engineering-Technologies-Rappaport/dp/0137134738/
+
+    Wireless Receiver Design for Digital Communications (2nd Edition) by Kevin McClaning
+
+    https://www.amazon.com/Wireless-Receiver-Digital-Communications-Telecommunications/dp/1891121804/
+
+    Microwave and RF Design of Wireless Systems by David M. Pozar
+
+    https://www.amazon.com/Microwave-Rf-Design-Wireless-Systems/dp/0471322822/
+
+### Amateur Radio and ARRL
+
+    The ARRL 2018 Handbook for Radio Communications
+
+    http://www.arrl.org/arrl-handbook-2018
+    https://www.amazon.com/ARRL-Handbook-Radio-Communications-Softcover/dp/1625950713/
+    https://www.amazon.com/ARRL-Handbook-Radio-Communications-Hardcover/dp/1625950721/
+
+    Software Defined Radio: for Amateur Radio Operators and Short Wave Listeners by Andrew Barron
+
+    https://www.amazon.com/Software-Defined-Radio-Operators-Listeners/dp/1534992421/
+
+    An Introduction to HF Software Defined Radio: SDR for Amateur Radio Operators by Andrew Barron ZL3DW
+
+    https://www.amazon.com/introduction-Software-Defined-Radio-Operators/dp/1500119938/
+
+### Academic and Conference Papers
+
+    [Spectrum Sensing on LTE Femtocells for GSM Spectrum Re-Farming Using Xilinx FPGAs](http://www2.warwick.ac.uk/fac/sci/eng/staff/saf/papers/sdrforum2009.pdf)
+    [Ship Detection with DVB-T Software Defined Passive Radar](https://kb.ettus.com/Ship_Detection_with_DVB-T_Software_Defined_Passive_Radar)
+    https://wiki.gnuradio.org/index.php/AcademicPapers
+    http://ieeexplore.ieee.org/Xplore/home.jsp
