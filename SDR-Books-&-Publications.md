@@ -1,4 +1,4 @@
-_Links and info compiled by [Belmy](https://github.com/BelmY) since 2019 to 2021_
+_Links and info compiled by [Belmy](https://github.com/BelmY) since 2019 to 2022_
 
 _Credits for abstracts, info and book contents by respective authors_
 
@@ -34,9 +34,13 @@ The web site sdrforengineers provides supplementary materials for the text, hand
 ***
 Alexander M. Wyglinski, Di Pu, Daniel J. Cullen. “Digital Communication Systems Education via Software-Defined Radio Experimentation.” Proceedings of the 118th ASEE Annual Conference and Exposition (Vancouver, BC, Canada), 26-29 June 2011.
 
-[Link to SDRLABS Textbooks](http://ecewp.ece.wpi.edu/wordpress/wireless/textbooks/sdrlabs/)
 
-[Link to Project 4305 Digital Communication Systems Education via SDR](http://users.wpi.edu/~isgelman/docs/old/ECE4305/4305-project/)
+[Link to Wireless Innovation Laboratory](https://www.wireless.wpi.edu/teaching/)
+
+[Link to SDRLABS Textbooks (broken)](http://ecewp.ece.wpi.edu/wordpress/wireless/textbooks/sdrlabs/)
+
+[Link to Project 4305 Digital Communication Systems Education via SDR (broken)](http://users.wpi.edu/~isgelman/docs/old/ECE4305/4305-project/)
+
 
 ### Contents
 Material used in course ECE4305
