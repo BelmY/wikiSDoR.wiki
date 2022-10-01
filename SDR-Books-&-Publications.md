@@ -30,12 +30,16 @@ This book is written for both industry practitioners who are seeking to enhance 
 
 The web site sdrforengineers provides supplementary materials for the text, hands on content, labs, assignments, end of chapter questions, that anyone can use or contribute to.
 
-## Book 2. Digital Communication Systems Education via Software-Defined Radio Experimentation
+## Reference 2. Digital Communication Systems Education via Software-Defined Radio Experimentation and many more
 ***
 Alexander M. Wyglinski, Di Pu, Daniel J. Cullen. “Digital Communication Systems Education via Software-Defined Radio Experimentation.” Proceedings of the 118th ASEE Annual Conference and Exposition (Vancouver, BC, Canada), 26-29 June 2011.
 
 
 [Link to Wireless Innovation Laboratory](https://www.wireless.wpi.edu/teaching/)
+
+[ECE 4305. Software-Defined Radio Systems and Analysis (Online Lectures)](https://www.youtube.com/playlist?list=PLBfTSoOqoRnOTBTLahXBlxaDUNWdZ3FdS)
+
+Cat. I This course provides students with hands-on exposure to the design and implementation of modern digital communication systems using software-defined radio technology. The prototyping and real-time experimentation of these systems via software-defined radio will enable greater flexibility in the assessment of design trade-offs as well as the illustration of ?real world? operational behavior. Performance comparisons with quantitative analytical techniques will be conducted in order to reinforce digital communication system design concepts. In addition to laboratory modules, a final course project will synthesize topics covered in class. Course topics include software-defined radio architectures and implementations, digital signaling and data transmission analysis in noise, digital receiver structures (matched filtering, correlation), multicarrier communication techniques, radio frequency spectrum sensing and identification (energy detection, matched filtering), and fundamentals of radio resource management. Recommended background: ECE 3311, MA 2621, familiarity with Simulink, familiarity with general programming.
 
 [Link to SDRLABS Textbooks (broken)](http://ecewp.ece.wpi.edu/wordpress/wireless/textbooks/sdrlabs/)
 
